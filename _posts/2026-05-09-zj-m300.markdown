@@ -3,6 +3,7 @@ layout: posts
 title:  "ZJ m300 bineary search tree解"
 date:   2026-05-09  16:07:45 +0800
 ---
+一個關於透過前序遍歷（preorder traversal）一二元搜尋樹的結果輸出後序遍歷（postorder traversal）其的結果的題目。
 
 # 題目概述
 
